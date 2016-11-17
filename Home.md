@@ -1,4 +1,3 @@
-Welcome to the words-of-don-t-recongnize wiki!
 batch  一批
 accuracy 精确 准确
 entropy 熵
