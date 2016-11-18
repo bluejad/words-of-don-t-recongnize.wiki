@@ -445,3 +445,6 @@ convergence 收敛
 Consistency 一致性
 converge 收敛
 i.e. 即:
+In other words 换一种说法 就是说
+inconvenient 不方便
+prone 倾向
