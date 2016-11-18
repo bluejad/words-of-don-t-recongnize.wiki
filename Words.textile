@@ -453,3 +453,6 @@ respect 尊重
 interpret 解释
 dissimilarity 不同 异样
 divergence 发散
+misnomer 误称
+minimum value of zero 最小值是零
+previously 先前
