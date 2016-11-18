@@ -451,3 +451,5 @@ prone 倾向
 empirical distribution pˆdata 经验分布pˆdata
 respect 尊重
 interpret 解释
+dissimilarity 不同 异样
+divergence 发散
