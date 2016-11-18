@@ -448,3 +448,6 @@ i.e. 即:
 In other words 换一种说法 就是说
 inconvenient 不方便
 prone 倾向
+empirical distribution pˆdata 经验分布pˆdata
+respect 尊重
+interpret 解释
