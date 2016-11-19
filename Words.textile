@@ -456,3 +456,6 @@ divergence 发散
 misnomer 误称
 minimum value of zero 最小值是零
 previously 先前
+practitioner 从业者
+scenarios 场景
+posterior 后部
