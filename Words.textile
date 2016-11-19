@@ -459,3 +459,5 @@ previously 先前
 practitioner 从业者
 scenarios 场景
 posterior 后部
+assessment 评定
+alternative 替代
