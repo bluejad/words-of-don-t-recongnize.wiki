@@ -420,7 +420,7 @@ demonstrate 演示
 previously unseen 以前看不见
 generalization 泛化
 Typically 通常
-we have accessto a set 我们访问一个训练集
+we have access to a set 我们访问一个训练集
 So far 至今 迄今 到目前为止
 arbitrarily 任意地 武断地
 assumptions 假设
@@ -461,3 +461,8 @@ scenarios 场景
 posterior 后部
 assessment 评定
 alternative 替代
+integral 积分
+aspirations 愿望 抱负
+proposed 提出
+essentially 基本上
+suﬃciently 足够
