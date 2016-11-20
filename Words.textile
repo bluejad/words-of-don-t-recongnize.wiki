@@ -483,3 +483,4 @@ indicate 表明
 intercept 截距
 depicted 描述
 preserve 保留
+specify 指定
