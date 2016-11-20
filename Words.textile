@@ -473,3 +473,5 @@ resembles 类似
 disciplines 科学
 inﬁnite-dimensional 无线维
 generic 通常
+advent 直到deterministic确定性
+lack缺乏outweigh超过
