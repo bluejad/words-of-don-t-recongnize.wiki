@@ -466,3 +466,6 @@ aspirations 愿望 抱负
 proposed 提出
 essentially 基本上
 suﬃciently 足够
+practitioner 从业者
+intermediate 中间
+overall 总体
