@@ -478,3 +478,8 @@ deterministic 确定性
 lack 缺乏 
 outweigh 超过
 unambiguous 明确 不含糊
+compact 紧凑
+indicate 表明
+intercept 截距
+depicted 描述
+preserve 保留
