@@ -484,3 +484,8 @@ intercept 截距
 depicted 描述
 preserve 保留
 specify 指定
+mutate 突变
+subtract 减去
+subtitle 字幕
+Sine and Cosine 正弦和余弦
+mug 杯子
