@@ -489,3 +489,10 @@ subtract 减去
 subtitle 字幕
 Sine and Cosine 正弦和余弦
 mug 杯子
+Viewpoint variation 视角变化
+Scale variation 大小变化
+Deformation 形变
+Occlusion 遮挡
+Illumination conditions 光照条件
+Background clutter 背景干扰
+Inter-class variation 类内差异
