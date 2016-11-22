@@ -496,3 +496,8 @@ Occlusion 遮挡
 Illumination conditions 光照条件
 Background clutter 背景干扰
 Inter-class variation 类内差异
+stretch pixels into signle column 将像素拉伸成符号列
+deer 鹿
+normalization 归一化
+max margin 最大边界
+duals 对偶
