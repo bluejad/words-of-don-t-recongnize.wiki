@@ -501,3 +501,4 @@ deer 鹿
 normalization 归一化
 max margin 最大边界
 duals 对偶
+Mini-batch gradient descent 小批量数据梯度下降
