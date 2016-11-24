@@ -502,3 +502,8 @@ normalization 归一化
 max margin 最大边界
 duals 对偶
 Mini-batch gradient descent 小批量数据梯度下降
+neuron 神经元
+synapses 突触
+axon 轴突
+dendrite 树突
+全连接层 fully-connected layer
