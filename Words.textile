@@ -507,3 +507,9 @@ synapses 突触
 axon 轴突
 dendrite 树突
 全连接层 fully-connected layer
+批量归一化 Batch Normalization
+评分函数 score function
+均值减法 Mean subtraction
+归一化 Normalization
+白化 Whitening
+稀疏初始化 Sparse initialization
