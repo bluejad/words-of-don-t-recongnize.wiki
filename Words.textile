@@ -515,3 +515,6 @@ Whitening 白化
 Sparse initialization 稀疏初始化 
 Max norm constraints 最大范式约束 
 Dropout 随机失活 
+receptive field 感受域
+stride 步长
+dilation 扩张
