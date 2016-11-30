@@ -520,3 +520,5 @@ stride 步长
 dilation 扩张
 unfold 展开
 export 出口
+truncate 截短
+truncated 截断 去掉了头
